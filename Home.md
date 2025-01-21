@@ -39,7 +39,7 @@ Hey fam! Welcome to the **Auto Website Visitor** Wiki! 🚀 This is your one-sto
    ```  
 3. Done? Cool. Now just flex:  
    ```bash  
-   python -m auto-website-visitor  
+   auto-website-visitor  
    ```  
 
 ---
@@ -60,7 +60,7 @@ Hey fam! Welcome to the **Auto Website Visitor** Wiki! 🚀 This is your one-sto
    - Windows users, just double-click the `.exe`.  
    - Python gang, run:  
      ```bash  
-     python -m auto-website-visitor  
+     auto-website-visitor  
      ```  
 2. **Enter Your Deets**:  
    - 🌐 Website URL  
